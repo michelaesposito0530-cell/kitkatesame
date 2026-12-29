@@ -1,11 +1,11 @@
 // KitKat Studio — concept/esame. Vanilla JS, nessuna dipendenza esterna.
 
 const FLAVORS = [
-  { id:'classic',   name:'Classic',          color:'#d81f3f' },
-  { id:'raspberry', name:'Raspberry Dream',  color:'#e6457a' },
-  { id:'caramel',   name:'Salted Caramel',   color:'#e8914a' },
-  { id:'matcha',    name:'Matcha',           color:'#7c9a5b' },
-  { id:'cookies',   name:'Cookies & Cream',  color:'#e9ddc5', dark:true },
+  { id:'classic',   name:'Classic',          color:'#e2231a' },
+  { id:'raspberry', name:'Raspberry Dream',  color:'#e6327f' },
+  { id:'caramel',   name:'Salted Caramel',   color:'#e8954a' },
+  { id:'matcha',    name:'Matcha',           color:'#6fae3e' },
+  { id:'cookies',   name:'Cookies & Cream',  color:'#ede6d9', dark:true },
 ];
 
 const BOX_STYLES = [
@@ -148,6 +148,7 @@ function renderPackGrid(){
     return `
       <div class="pack-card" data-id="${f.id}">
         <div class="pack-tile" style="background:${f.color}">
+          <span class="pack-tile-brand">KitKat</span>
           ${count>0?`<span class="pack-tile-count">${count}</span>`:''}
           <span class="pack-tile-name" style="${f.dark?'color:#5c3b42':''}">${f.name}</span>
         </div>
