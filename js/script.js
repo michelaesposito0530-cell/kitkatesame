@@ -1,4 +1,4 @@
-// KitKat Studio — concept/esame. Vanilla JS, nessuna dipendenza esterna.
+// Mikatak Studio — concept/esame. Vanilla JS, nessuna dipendenza esterna.
 
 const FLAVORS = [
   { id:'classic',   name:'Classic',          color:'#e2231a' },
@@ -120,7 +120,7 @@ function renderFlavorRow(){
   flavorRow.innerHTML = FLAVORS.map(f => `
     <button type="button" class="flavor-chip ${builder.favorites.has(f.id)?'selected':''}" data-id="${f.id}">
       <span class="flavor-pack" style="background:${f.color}">
-        <span class="flavor-pack-brand">KitKat</span>
+        <span class="flavor-pack-brand">Mikatak</span>
         <span class="flavor-pack-name" style="${f.dark?'color:#5c3b42':''}">${f.name}</span>
       </span>
       <span class="flavor-label">${f.name}</span>
@@ -148,7 +148,7 @@ function renderPackGrid(){
     return `
       <div class="pack-card" data-id="${f.id}">
         <div class="pack-tile" style="background:${f.color}">
-          <span class="pack-tile-brand">KitKat</span>
+          <span class="pack-tile-brand">Mikatak</span>
           ${count>0?`<span class="pack-tile-count">${count}</span>`:''}
           <span class="pack-tile-name" style="${f.dark?'color:#5c3b42':''}">${f.name}</span>
         </div>

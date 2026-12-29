@@ -1,4 +1,4 @@
-/* KitKat Studio — concept/esame. Single committed visual world (no dark mode): a warm pink-to-orange brand gradient stage with white content cards. */
+/* Mikatak Studio — concept/esame. Single committed visual world (no dark mode): a warm pink-to-orange brand gradient stage with white content cards. */
 
 :root{
   --font-display:'Poppins', system-ui, sans-serif;
@@ -142,7 +142,7 @@ textarea,input{font-family:inherit;}
 .ribbon-art{width:280px;height:260px;}
 .mini-box{width:200px;}
 .mini-box-lid{height:70px;background:#fff;border-radius:14px 14px 4px 4px;box-shadow:var(--shadow-card);position:relative;}
-.mini-box-lid::after{content:'KitKat';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-style:italic;color:#c81457;}
+.mini-box-lid::after{content:'Mikatak';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-style:italic;color:#c81457;}
 .mini-box-row{display:flex;gap:6px;background:#fff2eb;border-radius:4px 4px 14px 14px;padding:10px;box-shadow:var(--shadow-card);}
 .mini-box-row span{flex:1;height:60px;border-radius:4px;}
 
