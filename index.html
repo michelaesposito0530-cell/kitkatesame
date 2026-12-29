@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KitKat Studio — Crea il tuo mix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="stage" id="stage">
+  <div class="floaters" aria-hidden="true" id="floaters"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="back-link" id="backBtn" hidden>&larr; back</button>
+      <a class="logo" href="#" id="logoLink">
+        <span class="logo-badge">KitKat</span>
+      </a>
+      <div class="header-icons">
+        <button class="icon-btn" aria-label="Cerca" type="button">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Account" type="button">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.4-3.6 4.2-5.4 7-5.4s5.6 1.8 7 5.4"/></svg>
+        </button>
+        <button class="icon-btn cart-icon-btn" id="cartBtn" aria-label="Carrello" type="button">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.3" fill="currentColor" stroke="none"/><circle cx="17" cy="20" r="1.3" fill="currentColor" stroke="none"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME: hero carousel -->
+  <section class="view view-home" id="view-home">
+    <div class="hero-track" id="heroTrack">
+
+      <article class="hero-slide" data-slide="0">
+        <div class="hero-copy">
+          <h1>A little break,<br>big joy.</h1>
+          <p>Scopri i nuovi gusti e crea il tuo mix personalizzato.</p>
+          <button class="btn btn-ghost" data-go="flavors">explore &rarr;</button>
+        </div>
+        <div class="hero-art hero-art-pack">
+          <div class="pack-tilt pack-raspberry">
+            <span class="pack-brand">KitKat</span>
+            <span class="pack-flavor">Raspberry<br>Dream</span>
+          </div>
+          <svg class="berry berry-a" viewBox="0 0 24 24"><use href="#icon-berry"/></svg>
+          <svg class="berry berry-b" viewBox="0 0 24 24"><use href="#icon-berry"/></svg>
+          <svg class="choc choc-a" viewBox="0 0 24 24"><use href="#icon-choc"/></svg>
+          <svg class="choc choc-b" viewBox="0 0 24 24"><use href="#icon-choc"/></svg>
+        </div>
+      </article>
+
+      <article class="hero-slide" data-slide="1">
+        <div class="hero-copy">
+          <h1>Take a break<br>in your way.</h1>
+          <p>Trova il momento perfetto per la tua pausa KitKat.</p>
+          <button class="btn btn-ghost" data-go="flavors">find out more &rarr;</button>
+        </div>
+        <div class="hero-art">
+          <svg class="ribbon-art" viewBox="0 0 320 300" aria-hidden="true">
+            <path d="M40 260 C 40 180, 220 220, 220 140 C 220 70, 120 70, 110 30" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="34" stroke-linecap="round"/>
+            <path d="M40 260 C 40 180, 220 220, 220 140 C 220 70, 120 70, 110 30" fill="none" stroke="#e8225a" stroke-width="22" stroke-linecap="round"/>
+            <g transform="translate(96,8)">
+              <rect x="0" y="16" width="30" height="20" fill="#e8225a" rx="2"/>
+              <path d="M15 16 L15 0 L34 6 Z" fill="#e8225a"/>
+              <text x="15" y="30" font-size="7" fill="#fff" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="700">KK</text>
+            </g>
+          </svg>
+          <svg class="choc choc-c" viewBox="0 0 24 24"><use href="#icon-choc"/></svg>
+        </div>
+      </article>
+
+      <article class="hero-slide" data-slide="2">
+        <div class="hero-copy">
+          <h1>Create your<br>own mix.</h1>
+          <p>Scegli i gusti, componi la tua scatola, in pochi passi.</p>
+          <button class="btn btn-ghost" data-go="flavors">start building &rarr;</button>
+        </div>
+        <div class="hero-art hero-art-box">
+          <div class="mini-box">
+            <div class="mini-box-lid"></div>
+            <div class="mini-box-row">
+              <span style="background:#d81f3f"></span>
+              <span style="background:#e14a7c"></span>
+              <span style="background:#e8914a"></span>
+              <span style="background:#7c9a5b"></span>
+            </div>
+          </div>
+          <svg class="choc choc-d" viewBox="0 0 24 24"><use href="#icon-choc"/></svg>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="hero-pagination">
+      <span class="hero-dot active" data-dot="0"></span>
+      <span class="hero-page-count"><span id="heroCur">01</span> &mdash; 03</span>
+    </div>
+    <button class="scroll-cue" id="scrollCue" aria-label="Avanti" type="button">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </button>
+  </section>
+
+  <!-- BUILDER CARD (steps 1-4) -->
+  <section class="view view-card" id="view-builder" hidden>
+    <div class="card builder-card">
+      <div class="card-top">
+        <div class="step-dots" id="stepDots">
+          <span data-step="1"></span><span data-step="2"></span><span data-step="3"></span><span data-step="4"></span>
+        </div>
+        <span class="step-label" id="stepLabel">step 1 / 4</span>
+      </div>
+
+      <!-- step 1: choose flavors -->
+      <div class="builder-step" data-step="1">
+        <h2 class="step-title">CHOOSE YOUR FLAVORS</h2>
+        <p class="step-sub">Select your favorite ones</p>
+        <div class="flavor-row" id="flavorRow"></div>
+        <div class="step-actions">
+          <button class="btn btn-dark" id="toStep2" disabled>next &rarr;</button>
+        </div>
+      </div>
+
+      <!-- step 2: build your box -->
+      <div class="builder-step" data-step="2" hidden>
+        <h2 class="step-title">BUILD YOUR BOX</h2>
+        <p class="step-sub">Choose up to 12 pieces</p>
+        <div class="build-layout">
+          <div class="pack-grid" id="packGrid"></div>
+          <aside class="box-preview">
+            <h3>Your box</h3>
+            <p class="box-count"><span id="boxCount">0</span> / 12 selected</p>
+            <div class="box-swatches" id="boxSwatches"></div>
+            <p class="box-price" id="boxPrice">€ 0,00</p>
+            <button class="btn btn-dark btn-block" id="toStep3" disabled>next &rarr;</button>
+          </aside>
+        </div>
+      </div>
+
+      <!-- step 3: box style -->
+      <div class="builder-step" data-step="3" hidden>
+        <h2 class="step-title">CHOOSE YOUR BOX</h2>
+        <p class="step-sub">Pick a style and add a message, if you like</p>
+        <div class="style-grid" id="styleGrid"></div>
+        <div class="field">
+          <label for="giftMessage">Messaggio regalo (facoltativo)</label>
+          <textarea id="giftMessage" maxlength="80" placeholder="Es. Buona pausa!"></textarea>
+        </div>
+        <div class="step-actions">
+          <button class="btn btn-dark" id="toStep4">next &rarr;</button>
+        </div>
+      </div>
+
+      <!-- step 4: review -->
+      <div class="builder-step" data-step="4" hidden>
+        <h2 class="step-title">REVIEW YOUR BOX</h2>
+        <p class="step-sub">Check everything before adding it to your cart</p>
+        <div class="review-box" id="reviewBox"></div>
+        <div class="step-actions">
+          <button class="btn btn-dark btn-block" id="addToCartBtn">add to cart &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CART -->
+  <section class="view view-card" id="view-cart" hidden>
+    <div class="card">
+      <h2 class="step-title">YOUR CART</h2>
+      <p class="step-sub">Check your selection before checkout</p>
+      <div class="cart-list" id="cartList"></div>
+      <div class="cart-summary">
+        <div class="summary-line"><span>Subtotal</span><span id="cartSubtotal">€ 0,00</span></div>
+        <button class="btn btn-dark btn-block" id="toCheckoutBtn" disabled>proceed to checkout &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKOUT -->
+  <section class="view view-card" id="view-checkout" hidden>
+    <div class="card">
+      <h2 class="step-title">CHECKOUT</h2>
+      <p class="step-sub">Simulazione a scopo didattico &mdash; nessun pagamento reale</p>
+      <form id="checkoutForm">
+        <div class="field">
+          <label for="ckName">Nome e cognome</label>
+          <input id="ckName" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="ckAddr">Indirizzo di consegna</label>
+          <input id="ckAddr" type="text" autocomplete="street-address" required>
+        </div>
+        <fieldset>
+          <legend>Metodo di pagamento (demo)</legend>
+          <label class="pay-option"><input type="radio" name="pay" value="card" checked> Carta &mdash; demo</label>
+          <label class="pay-option"><input type="radio" name="pay" value="paypal"> PayPal &mdash; demo</label>
+        </fieldset>
+        <button type="submit" class="btn btn-dark btn-block">place order (demo) &rarr;</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- THANK YOU -->
+  <section class="view view-card" id="view-thanks" hidden>
+    <div class="card card-centered">
+      <div class="check-circle">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <h2 class="step-title">Thank you!</h2>
+      <p class="step-sub">Your order has been placed.</p>
+      <p class="order-ref" id="orderRef"></p>
+      <button class="btn btn-ghost btn-dark-bg" id="backToShop">back to shop &rarr;</button>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  Progetto concept non ufficiale, realizzato per un esame scolastico. KitKat® è un marchio registrato; questo sito non è affiliato né approvato dall'azienda.
+</footer>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="icon-berry" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="9" cy="10" r="2.1"/><circle cx="14" cy="9" r="2.1"/><circle cx="11.5" cy="13.5" r="2.1"/><circle cx="16" cy="13" r="2.1"/><circle cx="13" cy="17" r="2.1"/><path d="M12 3c1.6 0 2.4 1.6 2.4 1.6S13.6 6 12 6s-2.4-1.4-2.4-1.4S10.4 3 12 3Z"/></g></symbol>
+    <symbol id="icon-choc" viewBox="0 0 24 24"><g fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><path d="M11 7h2v2h-2z" opacity=".6"/></g></symbol>
+  </defs>
+</svg>
+
+<script src="js/script.js"></script>
+</body>
+</html>
